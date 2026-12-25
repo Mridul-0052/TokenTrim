@@ -27,7 +27,7 @@ TokenTrim is a free web tool that shows teams how much they're overpaying for LL
 Requirements: Node.js 22+.
 
 ```
-git clone https://github.com/Prabhkaur18/TokenTrim.git
+git clone https://github.com/Mridul-0052/TokenTrim.git
 cd TokenTrim
 npm install
 npm run dev          # http://localhost:3000
